@@ -1,5 +1,15 @@
 # Groceries iOS
 
+## Agent scope (parent `../AGENTS.md`)
+
+**Writes:** Only this repository, per the active spec or user request. Do not change sibling client or service source unless the spec instructs you to.
+
+**Reads:** Read this repo and `/specs/` as needed without asking first. Ask before unrelated repositories or credential files.
+
+**Tasks:** Spec execution, review, explore, and plan follow the **task types** and **read vs write scope** in the monorepo root `AGENTS.md`.
+
+---
+
 Follow the parent project rules and the active spec:
 `../specs/ios-first-test-follow-up.md`.
 
