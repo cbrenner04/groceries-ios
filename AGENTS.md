@@ -35,6 +35,6 @@ Run each command from the repository specified by the active spec, one repositor
 The `ios/` source tree comes from the Capacitor 8 Swift Package Manager template.
 Only development signing settings may be hand-edited in the generated Xcode project.
 
-Use the production API: `https://cjb-groceries.herokuapp.com`.
+Use the production API: `https://api.groceries-app.com`.
 The user enters credentials and performs the production-data smoke test.
 Do not store credentials, commit, push, or publish without further instructions.

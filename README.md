@@ -4,7 +4,7 @@ An iPhone app that packages the existing Groceries React client in a Capacitor s
 The UI lives in the sibling `groceries-client` repository; this repository owns the native iOS project
 and the workflow for bundling the client.
 
-The app uses the production API at `https://cjb-groceries.herokuapp.com`.
+The app uses the production API at `https://api.groceries-app.com`.
 Actions in the app change real grocery data.
 
 ## Requirements
@@ -20,7 +20,7 @@ Actions in the app change real grocery data.
 Build the web app from `groceries-client`:
 
 ```sh
-VITE_API_BASE=https://cjb-groceries.herokuapp.com npm run build
+VITE_API_BASE=https://api.groceries-app.com npm run build
 ```
 
 From `groceries-ios`, install the locked dependencies on first setup:
